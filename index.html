@@ -2,34 +2,65 @@
 <html lang="ru">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Я - студент ВШЭ</title>
         <link rel="icon" href="images/hse_logo.jpg">
+        
+        <!-- Подключение внешнего CSS -->
+        <link rel="stylesheet" href="style.css">
+
+        <!-- Внутренние стили (тег style) -->
+        <style>
+            /* Стили для баннера, специфичные для этой страницы */
+            .hero-section {
+                background: linear-gradient(135deg, #102a54 0%, #2a5298 100%);
+                color: white;
+                padding: 40px 20px;
+                text-align: center;
+                border-radius: 8px;
+                margin-bottom: 20px;
+            }
+            /* Псевдоэлемент: первая буква в баннере */
+            .hero-section p::first-letter {
+                font-size: 2em;
+                font-weight: bold;
+                color: #e31e24;
+            }
+        </style>
     </head>
     <body>
-        <header>
+        <header class="main-header">
             <h1>Я - студент ВШЭ</h1>
         </header>
 
-        <!--Перечисление сайтов с помощью <nav>-->
-        <nav>
-            <ul>
-            <li><a href="index.html">Главная страничка</a></li>
-            <li><a href="https://github.com/Syorito7">Мой GitHub</a></li>
-            <li><a href="https://vk.ru/syorito_haru">Мой VK</a></li>
+        <!-- Навигация с ID и классом для Flexbox -->
+        <nav id="main-nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная страничка</a></li>
+                <li><a href="feedback.html">Обратная связь</a></li>
+                <li><a href="https://github.com/Syorito7">Мой GitHub</a></li>
+                <li><a href="https://vk.ru/syorito_haru">Мой VK</a></li>
             </ul>
         </nav>
 
-        <!-- Секция main-->
-        <main> <!-- ГЛАВНОЕ содержимое этой страницы -->
-            <section>  <!-- Первая секция -->
-                <h2>Кто я </h2>
+        <!-- Основное содержимое -->
+        <main class="container">
+            <!-- Баннер с inline-стилем (рамка) -->
+            <div class="hero-section" style="border: 3px solid #e31e24;">
+                <h2 style="color: #ffffff; font-size: 2.5em; margin-top: 0;">Добро пожаловать!</h2>
+                <p>Меня зовут Никита, и я учусь в НИУ ВШЭ.</p>
+            </div>
+
+            <section class="content-block">
+                <div class="badge">Студент 4 курса</div>
+                <h2>Кто я</h2>
                 <p>
                     Меня зовут <strong>Никита</strong>, и я учусь в
                     <em>
                         Национальном исследовательском университете «Высшая школа экономики»
                     </em>.
-                        Я студент <span>четвёртого курса</span> образовательной программы
-                        «<span>Прикладная математика</span>».          
+                    Я студент <span style="color: #0050b3; font-weight: bold;">четвёртого курса</span> 
+                    образовательной программы «<span>Прикладная математика</span>».          
                 </p>
                 <p>
                     ВШЭ — это университет, где ценят <strong>академическую честность</strong>,
@@ -38,30 +69,33 @@
                 </p>
             </section>
             
-            <section>  <!-- Вторая секция -->
-            <h2>Мой университет</h2>
-            <figure>
-                <img src="images/hse_build.jpg" alt="Логотип Высшей школы экономики" width="480"> <!-- Фото корпуса Вышки -->
-                <figcaption>Корпус НИУ ВШЭ в Строгино</figcaption>
-            </figure>
+            <section class="content-block">
+                <h2>Мой университет</h2>
+                <figure style="text-align: center; margin: 0;">
+                    <!-- Исправлен alt, так как на фото корпус, а не логотип -->
+                    <img src="images/hse_build.jpg" alt="Корпус НИУ ВШЭ в Строгино" width="480">
+                    <figcaption style="margin-top: 10px; font-style: italic; color: #666;">
+                        Корпус НИУ ВШЭ в Строгино
+                    </figcaption>
+                </figure>
             </section>
 
-            <section> <!-- Третья секция -->
+            <section class="content-block">
                 <h2>Что мне нравится в ВШЭ</h2>
-                <ul>
+                <!-- Применен класс для кастомного списка с галочками -->
+                <ul class="custom-list">
                     <li>Сильные преподаватели</li>
                     <li>Современные корпуса</li>
                     <li>Английский язык в учебной программе</li>
                     <li>Студенческие клубы и проекты</li>
                 </ul>
             </section>
-
         </main>
 
-        <!-- Подвал страницы -->
+        <!-- Подвал -->
         <footer>
             <p>&copy; 2026 Студент ВШЭ. Учебный проект.</p>
             <p>Связаться: <a href="feedback.html">форма обратной связи</a></p>
-
+        </footer>
     </body>
 </html>
