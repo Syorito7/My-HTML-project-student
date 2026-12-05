@@ -1,0 +1,125 @@
+ <!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Обратная связь — Я - студент ВШЭ</title>
+        <link rel="icon" href="images/hse_logo.jpg">
+    </head>
+
+
+    <!-- Навигация по сайту-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная страничка</a></li>
+            <li><a href="feedback.html">Обратная связь</a></li>
+            <li><a href="https://github.com/Syorito7">Мой GitHub</a></li>
+            <li><a href="https://vk.ru/syorito_haru">Мой VK</a></li>
+        </ul>
+    </nav>
+
+    <!--Основное содержимое страницы -->
+
+    <main>
+        <section>
+            <h2>Форма обратной связи</h2>
+            <p>
+                Если у вас есть вопрос ко мне как к студенту ВШЭ,
+                    заполните форму ниже. Поля, отмеченные <strong>*</strong>,
+                    обязательны.
+            </p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Личные данные</legend>
+
+                    <p>
+                        <label for="name">Имя *</label><br>
+                        <input type="text" id="name" name="name"
+                            placeholder="Введите ваше имя" required>
+                    </p>
+
+                    <p>
+                        <label for ="email">Email *</label><br>
+                        <input type="email" id="email" name="email"
+                            placeholder="example@mail.ru" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Телефон</label><br>
+                        <input type="tel" id="phone" name="phone"
+                            placeholder="+7 (___) ___-__-__">
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Тема обращения</legend>
+
+                    <p>
+                        <label for="topic">Тема *</label><br>
+                        <select id="topic" name="topic" required>
+                            <option value="">- выберите тему -</option>
+                            <option value="study">Вопрос по учёбе</option>
+                            <option value="project">Совместный проект</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="course">Курс</label><br>
+                        <input type="number" id="course" name="course"
+                            min="1" max="6" value="4">
+                    </p>
+
+                    <p>
+                        <label for ="date">Удобная дата ответа</label><br>
+                        <input type="date" id="date" name="date">
+                    </p>
+
+                    <p>Предпочтительный свособ связи:</p>
+                        <p>
+                            <label>
+                                <input type="radio" name="contact" value="email" checked>
+                                Email
+                            </label>
+                            <label>
+                                <input type="radio" name="contact" value="phone">
+                                Телефон
+                            </label>
+                        </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Сообщение</legend>
+
+                    <p>
+                        <label for="message">Текст сообщения *</label><br>
+                        <textarea id="message" name="message" rows="6" cols="50"
+                                placeholder="Напишите ваш запрос..." required></textarea>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox" name="agree" required>
+                            Я согласен на обработку данных *
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <button type="submit">Отправить</button>
+                    <button type="reset">Очистить</button>
+                </p>
+
+            </form>
+
+            
+        </section>
+    </main>
+
+ <!-- Подвал: как на главной -->
+        <footer>
+            <p>&copy; 2026 Студент ВШЭ. Учебный проект.</p>
+            <p>Вернуться: <a href="index.html">на главную</a></p>
+</html>
